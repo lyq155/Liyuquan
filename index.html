@@ -27,7 +27,7 @@
     </nav>
 
     <div class="topbar-actions">
-      <a class="btn btn-ghost btn-small" href="assets/李钰泉-律师助理-简历.pdf" download>下载简历</a>
+      <a class="btn btn-ghost btn-small" id="resumeDownloadTop" href="assets/李钰泉-律师助理-简历.pdf" download>下载简历</a>
       <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -57,7 +57,7 @@
             <div class="portrait-corner top-right"></div>
             <div class="portrait-corner bottom-left"></div>
             <div class="portrait-corner bottom-right"></div>
-            <img src="assets/photo.jpg" alt="李钰泉的证件照" width="300" height="400">
+            <img id="profilePhoto" src="assets/photo.jpg" alt="李钰泉的证件照" width="300" height="400">
           </div>
           <div class="hero-caption">LI YUQUAN <span>｜</span> LEGAL ASSISTANT</div>
         </div>
@@ -269,7 +269,7 @@
                 </div>
                 <div class="contact-actions">
                   <a class="btn btn-light" href="mailto:2429597159@qq.com">发送邮件</a>
-                  <a class="btn btn-outline-light" href="assets/李钰泉-律师助理-简历.pdf" download>下载 PDF 简历</a>
+                  <a class="btn btn-outline-light" id="resumeDownloadContact" href="assets/李钰泉-律师助理-简历.pdf" download>下载 PDF 简历</a>
                 </div>
               </div>
             </div>
@@ -288,6 +288,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="assets.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

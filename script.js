@@ -1,6 +1,22 @@
 (function () {
   "use strict";
 
+  // 内嵌资源（用于 GitHub Pages，避免二进制文件）
+  var embedded = window.__RESUME_ASSETS__ || {};
+  if (embedded.photo) {
+    var photo = document.getElementById("profilePhoto");
+    if (photo) photo.src = embedded.photo;
+  }
+  if (embedded.resume) {
+    ["resumeDownloadTop", "resumeDownloadContact"].forEach(function (id) {
+      var link = document.getElementById(id);
+      if (link) {
+        link.href = embedded.resume;
+        link.setAttribute("download", "李钰泉-律师助理-简历.pdf");
+      }
+    });
+  }
+
   // 年份
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
